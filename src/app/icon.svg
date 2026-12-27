@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Newsletter Generator</title>
+  <rect width="64" height="64" rx="14" fill="#364fc7"/>
+  <path d="M13 15h32v34c0 3-2 5-5 5H18c-3 0-5-2-5-5z" fill="#eef2ff"/>
+  <path d="M45 25h8v24c0 3-2 5-5 5h-8c3 0 5-2 5-5z" fill="#bac8ff"/>
+  <path d="M19 23h20v5H19z" fill="#364fc7"/>
+  <path d="M19 33h9v9h-9z" fill="#5c7cfa"/>
+  <path d="M33 34h6m-6 7h6M19 47h20" stroke="#364fc7" stroke-width="3" stroke-linecap="round"/>
+</svg>
